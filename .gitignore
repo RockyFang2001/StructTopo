@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+/data/
+/work_dirs/
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pkl.gz
+*.log
